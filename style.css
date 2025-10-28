@@ -1,0 +1,200 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.back {
+  background: #066;
+  color: white;
+  padding: 10px;
+}
+
+.logo {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 30px;
+}
+
+.logo span {
+  color: #ffcc00;
+}
+
+.menu {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+.menu-item {
+  display: inline-block;
+  margin-left: 20px;
+  color: white;
+  font-size: 15px;
+}
+
+.action {
+  background: #ffcc00;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.hero {
+  background: #eef9f8;
+  padding: 30px;
+}
+
+.hero-left {
+  display: inline-block;
+  width: 45%;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.primary {
+  background: #ffcc00;
+  color: black;
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 5px;
+}
+
+.hero-right {
+  display: inline-block;
+  width: 45%;
+  text-align: right;
+}
+
+.hero-right img {
+  width: 160px;
+  border-radius: 6px;
+}
+
+.services {
+  padding: 30px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  color: #055;
+  margin-bottom: 30px;
+}
+
+.service-row {
+  margin-bottom: 40px;
+}
+
+.service-img {
+  display: inline-block;
+  width: 40%;
+  text-align: center;
+}
+
+.service-text {
+  display: inline-block;
+  width: 55%;
+}
+
+.service-name {
+  font-size: 20px;
+  color: #055;
+  margin-bottom: 8px;
+}
+
+.service-desc {
+  font-size: 14px;
+  color: #333;
+}
+
+.service-row img {
+  width: 220px;
+  border-radius: 8px;
+}
+
+.service-row:nth-child(2) img {
+  width: 280px; 
+}
+
+.contact {
+  background: #055;
+  color: white;
+  padding: 40px;
+}
+
+.section-title.dark {
+  color: #ffcc00;
+}
+
+.contact-area {
+  margin-top: 20px;
+}
+
+.map-box {
+  display: inline-block;
+  width: 45%;
+  vertical-align: top;
+}
+
+.map-box img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.info-box {
+  display: inline-block;
+  width: 45%;
+  margin-left: 4%;
+  vertical-align: top;
+}
+
+.info-row {
+  margin-bottom: 10px;
+}
+
+.input-like {
+  background: white;
+  height: 22px;
+  border-radius: 4px;
+}
+
+.send-like {
+  background: #ffcc00;
+  color: black;
+  padding: 7px 15px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.foot {
+  background: #044;
+  color: white;
+  padding: 15px;
+}
+
+.foot-left {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 30px;
+}
+
+.foot-left span {
+  color: #ffcc00;
+}
+
+.foot-right {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+.foot-right div {
+  display: inline-block;
+  margin-left: 15px;
+}
